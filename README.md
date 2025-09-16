@@ -1,2 +1,3 @@
 # College Recruitment Improvement Study
  
+# This project performs exploratory data analysis on survey data from CCM’s Department of Information Technologies. The survey, administered each Fall in entry-level computing and computer literacy courses, provides insight into who takes these classes, when/where they take them, and why they enroll.The goal is to help the department improve recruitment strategies, increase enrollment in computing majors, and strengthen outreach, especially for underrepresented groups.
